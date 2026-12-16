@@ -3,12 +3,12 @@
   "sent": [
     "available"
   ],
-  "candidate": "available",
-  "count": 1,
-  "last_check": 1797414717.1861267,
+  "candidate": null,
+  "count": 0,
+  "last_check": 1797450120.5437503,
   "last_success": 1797414717.1861267,
-  "last_status": "available",
-  "consecutive_errors": 0,
+  "last_status": "error",
+  "consecutive_errors": 1,
   "retry_after": 0,
   "notification_error": false,
   "notification_accepted_at": 1790964262.7528152
