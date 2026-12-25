@@ -5,10 +5,10 @@
   ],
   "candidate": null,
   "count": 0,
-  "last_check": 1798228278.1445088,
+  "last_check": 1798241739.1002173,
   "last_success": 1797414717.1861267,
   "last_status": "error",
-  "consecutive_errors": 42,
+  "consecutive_errors": 43,
   "retry_after": 0,
   "notification_error": false,
   "notification_accepted_at": 1790964262.7528152
